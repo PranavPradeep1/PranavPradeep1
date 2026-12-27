@@ -1,40 +1,48 @@
-# Hi there 👋, I'm Pranav Pradeep  
+# Hi, I'm Pranav Pradeep 👋
 
-🎓 **B.Tech CSE Student | Tech Enthusiast | Aspiring Engineer**  
-💡 Interested in **AI, Data Science, Software Development & Tech for Social Impact**
+🎓 **B.Tech Computer Science & Engineering Student**
+
+I'm an undergraduate engineering student exploring the intersection of **Artificial Intelligence, Data Science, Analytics and Software Development**.
+
+I enjoy learning how technology works, researching emerging solutions and building practical projects that solve real-world problems.
+
+### 🚀 Current Focus
+
+- Artificial Intelligence & Data Science
+- Data Analytics and Business Intelligence
+- Python, SQL and Problem Solving
+- Computer Science Fundamentals
+- GATE Preparation
+- Building practical projects and automation systems
+
+### 🛠️ Technical Skills
+
+**Programming:** Python, C, C++, Java, SQL
+
+**Web Fundamentals:** HTML, CSS
+
+**Areas of Interest:** AI, Data Science, Analytics, Automation
+
+**Tools:** Git, GitHub, VS Code, Power BI (learning)
+
+### 📂 Selected Projects
+
+- [AcademicX](https://github.com/PranavPradeep1/academicx) – AI-assisted academic dashboard.
+- [ProctorEye](https://github.com/PranavPradeep1/ProctorEye) – Java-based examination monitoring prototype.
+- [Portfolio Website](https://github.com/PranavPradeep1/portfolio-website) – Personal portfolio project.
+- [Python Projects](https://github.com/PranavPradeep1/Basic_python_projects) – Programming practice and mini-projects.
+
+### 📜 Learning & Certifications
+
+- CS50 – Introduction to Programming with Python
+- CS50 – Introduction to Databases with SQL
+- AWS Cloud Practitioner Essentials
+
+### 🌐 Connect With Me
+
+- LinkedIn: [Pranav Pradeep](https://www.linkedin.com/in/pranav-p-4b2179303/)
+- GitHub: [PranavPradeep1](https://github.com/PranavPradeep1)
 
 ---
 
-## 🚀 About Me  
-- 🧑‍💻 First-year **Computer Science Engineering** student  
-- 🤖 Passionate about **AI-driven solutions**, smart systems, and real-world problem solving  
-- 🌱 Currently learning **programming fundamentals, data structures, and emerging tech**  
-- 🛠️ Love building ideas that combine **technology + social good**  
-
----
-
-## 🔧 Tech Interests  
-- Artificial Intelligence & Machine Learning  
-- Data Science & Analytics  
-- Software Development  
-- Smart Devices & IoT  
-- Entrepreneurship & Innovation  
-
----
-
-## 📫 Connect With Me  
-- 💼 **LinkedIn:** [Pranav Pradeep](https://www.linkedin.com/in/pranav-p-4b2179303/)  
-- 🐦 **X (Twitter):** [@PranavP_1](https://x.com/PranavP_1)  
-- 📧 **Email:** sachupranav330@gmail.com  
-
----
-
-## 📊 GitHub Goals  
-- 📌 Share my learning journey  
-- 🧠 Build meaningful projects  
-- 🔁 Improve consistency & problem-solving skills  
-- 🌍 Collaborate with like-minded developers  
-
----
-
-✨ *“Learning, building, and growing — one commit at a time.”*  
+*Learning continuously. Building practically. Growing consistently.*
